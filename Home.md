@@ -9,6 +9,8 @@ Initial set of notes to be better organized in the future.
 * Note orientations and print settings for parts here:
 Pillow Blocks - Lay flat and use supports that don't get near the outer diameter bearing cut-out. Keeping that outer diameter as clean as possible is critical. Add a little too much elephant foot compensation. Nail you extruder calibration, else these will drive you mad when you press the bearing in and crack the block in half. 
 
+Pulleys - All my Pulleys should be printed with the boss pointing up and the countersink for the bolts facing down. They CAD is designed with built in support in the form of bridging supports, so you shouldn't need to use support for any pulley in this design.
+
 Core: I printed it with the bearing inserts on the z-axis so that the circle diameter isn't affected by the layer height.
 
 Stick/Gimbal I split the Thrustmaster version in half and used 3 4mm carbon fiber rods to join the halves. This ended up very strong.
